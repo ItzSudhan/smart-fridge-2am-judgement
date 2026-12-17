@@ -1,7 +1,7 @@
 """Write a smart fridge's 2 AM family-group-chat line to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Fourth 2 AM opening: Dad ate the lasagna labeled \"TOMORROW'S LUNCH,\" and technically, it is tomorrow."
+ENTRY = "Fourth 2 AM opening: Dad ate the lasagna Mom labeled \"TOMORROW'S LUNCH,\" and technically, it is tomorrow."
 
 
 def main():
