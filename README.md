@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ItzSudhan/smart-fridge-2am-judgement/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/ItzSudhan/smart-fridge-2am-judgement/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-The one sentence a smart fridge posts to the family group chat after the fourth 2 AM door opening, outing the night-time culprit. `main.py` (Python 3, standard library only) writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+The one sentence a smart fridge posts to the family group chat after the fourth 2 AM door opening: the snacker tiptoes so nobody finds out, and the fridge tells everyone. `main.py` (Python 3, standard library only) writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 ## Run it
 
